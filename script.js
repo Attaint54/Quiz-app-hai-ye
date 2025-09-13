@@ -12,7 +12,7 @@ var quiz = [
   {
     question: "Agar app sai niche ghari gir jai to sab sai pehle kon uthai ga?",
     options: ["Imran Khan", "Ali Amin Gandapur", "Shehbaz Sharif", "Altaf"],
-    correctAnswer: "",
+    correctAnswer: "Imran Khan",
   },
 ];
 
@@ -86,3 +86,4 @@ function showResult() {
 }
 
 renderQuestions();
+
